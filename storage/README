@@ -1,0 +1,17 @@
+# Password Vault
+
+Secure password manager built in Java using PBKDF2 + AES-GCM.
+
+## Features
+- Encrypts all entries with master password
+- Stores vault as JSON
+- Add, list, and get entries
+- PBKDF2 key derivation
+
+## Run
+```bash
+mvn clean package
+java -jar target/password-vault-1.0.0-jar-with-dependencies.jar init
+java -jar target/password-vault-1.0.0-jar-with-dependencies.jar add
+java -jar target/password-vault-1.0.0-jar-with-dependencies.jar list
+java -jar target/password-vault-1.0.0-jar-with-dependencies.jar get
